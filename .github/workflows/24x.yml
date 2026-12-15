@@ -12,8 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         nim-version:
-          - 2.4.0
+          - 2.4.4
           - 2.4.2
+          - 2.4.0
 
     steps:
       - name: Checkout
